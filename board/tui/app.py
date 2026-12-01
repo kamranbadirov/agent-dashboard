@@ -244,7 +244,7 @@ class Board(App):
             widgets.append(SectionHeader(header))
             widgets.append(ItemGrid(*[AgentTile(s).set_class(self.unseen(s), "alert") for s in items], min_column_width=TILE_MIN, max_column_width=TILE_MAX))
         if not widgets:
-            widgets.append(Static("No agents right now. Start one, and it shows up here.", id="empty"))
+            widgets.append(Static("No agents right now. Start one, and it shows up here.", classes="empty"))
         lst.mount_all(widgets)
         self.call_after_refresh(self.restore_focus)
 
